@@ -1,11 +1,111 @@
 <!DOCTYPE html>
-<html>
-  <head>
-    <title><%= title %></title>
-    <link rel='stylesheet' href='/stylesheets/style.css' />
-  </head>
-  <body>
-    <h1><%= title %></h1>
-    <p>Welcome to <%= title %></p>
-  </body>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title><%= user.nombre %> | Portfolio Ingeniero de Software</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <div class="header-info">
+                <h1><%= user.nombre %></h1>
+                <p class="tagline"><%= user.titular %></p>
+                <div class="contact-bar">
+                    <span>📍 <%= user.ubicacion %></span>
+                    <a href="mailto:<%= user.correo %>">📧 <%= user.correo %></a>
+                </div>
+                <div class="social-links">
+                    <a href="<%= user.githubPersonal %>" class="btn-outline" target="_blank">GitHub Personal</a>
+                    <a href="<%= user.githubEstudiante %>" class="btn-outline" target="_blank">GitHub Estudiante (UO)</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+
+        <section id="about">
+            <h2>Sobre mí</h2>
+            <p>
+                Estudiante de último año de <strong>Ingeniería de Software en la Universidad de Oviedo</strong>.
+                Mi formación abarca desde el desarrollo de sistemas a bajo nivel hasta aplicaciones web modernas y escalables.
+                Acostumbrado a trabajar bajo metodologías ágiles (SCRUM) y enfocado en la calidad del código y la arquitectura.
+            </p>
+        </section>
+
+        <section id="skills">
+            <h2>Stack Tecnológico</h2>
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <h3>Backend & Web</h3>
+                    <p>Java (Spring Boot), Node.js, Express, React, API REST, SQL.</p>
+                </div>
+                <div class="skill-category">
+                    <h3>Sistemas & Low Level</h3>
+                    <p>C, C++, C#, Arquitectura de SO, Estructuras de Datos.</p>
+                </div>
+                <div class="skill-category">
+                    <h3>Mobile & Games</h3>
+                    <p>Kotlin (Android), Unreal Engine 5, C++ (POO).</p>
+                </div>
+                <div class="skill-category">
+                    <h3>Herramientas</h3>
+                    <p>Git, GitHub, SCRUM, Metodologías Ágiles.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects">
+            <h2>Proyectos Destacados</h2>
+            <div class="projects-grid">
+                <% user.proyectos.forEach(p => { %>
+                    <div class="project-card">
+                        <div class="card-header">
+                            <span class="project-type"><%= p.tipo %></span>
+                            <% if (p.estado) { %>
+                                <span class="badge-status"><%= p.estado %></span>
+                            <% } %>
+                        </div>
+                        <h3><%= p.titulo %></h3>
+                        <p class="project-desc"><%= p.descripcion %></p>
+
+                        <ul class="project-details">
+                            <% p.detalles.forEach(d => { %>
+                                <li><%= d %></li>
+                            <% }) %>
+                        </ul>
+
+                        <div class="project-tech">
+                            <% p.tecnologias.forEach(t => { %>
+                                <span class="tech-tag"><%= t %></span>
+                            <% }) %>
+                        </div>
+                    </div>
+                <% }) %>
+            </div>
+        </section>
+
+        <section id="education">
+            <h2>Educación</h2>
+            <div class="edu-card">
+                <div class="edu-header">
+                    <h3>Grado en Ingeniería Informática del Software</h3>
+                    <span>2022 - 2026 (Actualidad)</span>
+                </div>
+                <p><strong>Universidad de Oviedo (Escuela de Ingeniería Informática)</strong></p>
+                <p>Especialización en desarrollo de software, gestión de proyectos y sistemas distribuidos.</p>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 <%= user.nombre %> - Oviedo, Asturias</p>
+    </footer>
+
+</body>
 </html>
