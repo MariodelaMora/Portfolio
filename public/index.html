@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mario de la Mora Martínez | Software Engineer</title>
+  <meta name="description" content="Portfolio de Mario de la Mora Martínez, Ingeniero de Software especializado en desarrollo fullstack, sistemas de bajo nivel y videojuegos.">
+
+  <meta property="og:title" content="Mario de la Mora Martínez | Software Engineer">
+  <meta property="og:description" content="Portfolio de Mario de la Mora Martínez, Ingeniero de Software especializado en desarrollo fullstack, sistemas de bajo nivel y videojuegos.">
+  <meta property="og:type" content="website">
+
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%236366f1'/%3E%3Cstop offset='100%25' stop-color='%23ec4899'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='100' height='100' rx='22' fill='url(%23g)'/%3E%3Ctext x='50' y='68' font-size='48' font-family='Arial,sans-serif' font-weight='700' fill='white' text-anchor='middle'%3EM%3C/text%3E%3C/svg%3E">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/stylesheets/style.css">
+</head>
+<body>
+
+  <div class="bg-glow" aria-hidden="true"></div>
+
+  <nav class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#top" class="logo">MM<span>.</span></a>
+      <button class="nav-toggle" id="navToggle" aria-label="Abrir menú" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about" class="nav-link">Sobre mí</a></li>
+        <li><a href="#skills" class="nav-link">Stack</a></li>
+        <li><a href="#projects" class="nav-link">Proyectos</a></li>
+        <li><a href="#education" class="nav-link">Educación</a></li>
+        <li><a href="#contact" class="nav-link">Contacto</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <header id="top">
+    <div class="container header-info reveal">
+      <p class="eyebrow">&lt;hola, soy&gt;</p>
+      <h1>Mario de la Mora <span class="gradient-text">Martínez</span></h1>
+      <p class="tagline" id="tagline"></p>
+      <div class="contact-bar">
+        <span>📍 Oviedo, Asturias</span>
+        <a href="mailto:mariodelamoram@gmail.com">📧 mariodelamoram@gmail.com</a>
+      </div>
+      <div class="social-links">
+        <a href="https://github.com/MariodelaMora" class="btn-outline" target="_blank" rel="noopener">GitHub Personal</a>
+        <a href="https://github.com/uo281860" class="btn-outline" target="_blank" rel="noopener">GitHub Estudiante (UO)</a>
+        <a href="#contact" class="btn-solid">Contactar</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <section id="about" class="reveal">
+      <h2><span class="section-index">01</span>Sobre mí</h2>
+      <p class="about-text">
+        Estudiante de último año de <strong>Ingeniería de Software en la Universidad de Oviedo</strong>.
+        Mi formación abarca desde el desarrollo de sistemas a bajo nivel hasta aplicaciones web modernas y escalables.
+        Acostumbrado a trabajar bajo metodologías ágiles (SCRUM) y enfocado en la calidad del código y la arquitectura.
+      </p>
+    </section>
+
+    <section id="skills" class="reveal">
+      <h2><span class="section-index">02</span>Stack Tecnológico</h2>
+      <div class="skills-grid">
+        <div class="skill-category">
+          <h3>Backend &amp; Web</h3>
+          <p>Java (Spring Boot), Node.js, Express, React, API REST, SQL.</p>
+        </div>
+        <div class="skill-category">
+          <h3>Sistemas &amp; Low Level</h3>
+          <p>C, C++, C#, Arquitectura de SO, Estructuras de Datos.</p>
+        </div>
+        <div class="skill-category">
+          <h3>Mobile &amp; Games</h3>
+          <p>Kotlin (Android), Unreal Engine 5, C++ (POO).</p>
+        </div>
+        <div class="skill-category">
+          <h3>Herramientas</h3>
+          <p>Git, GitHub, SCRUM, Metodologías Ágiles.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="reveal">
+      <h2><span class="section-index">03</span>Proyectos Destacados</h2>
+      <div class="projects-grid">
+
+        <div class="project-card">
+          <div class="card-header">
+            <span class="project-type">Mobile</span>
+          </div>
+          <h3>Social Party App</h3>
+          <p class="project-desc">Red social móvil para gestión de eventos locales con arquitectura MVVM.</p>
+          <ul class="project-details">
+            <li>Sistema de amistades y perfiles de usuario.</li>
+            <li>Gestión de asistencia a eventos en tiempo real.</li>
+            <li>Persistencia de datos y autenticación con Firebase.</li>
+          </ul>
+          <div class="project-tech">
+            <span class="tech-tag">Kotlin</span>
+            <span class="tech-tag">Android SDK</span>
+            <span class="tech-tag">Firebase</span>
+          </div>
+          <a href="https://github.com/MariodelaMora" class="card-link" target="_blank" rel="noopener">Ver en GitHub →</a>
+        </div>
+
+        <div class="project-card">
+          <div class="card-header">
+            <span class="project-type">Game Dev</span>
+          </div>
+          <h3>Tactical Shooter 3D (Unreal Engine)</h3>
+          <p class="project-desc">Minijuego de disparos en primera persona inspirado en mecánicas de Counter-Strike.</p>
+          <ul class="project-details">
+            <li>Implementación de lógica de disparo y colisiones.</li>
+            <li>IA enemiga básica con árboles de comportamiento.</li>
+            <li>Sistema de objetivos: plantado y desactivación de bomba.</li>
+          </ul>
+          <div class="project-tech">
+            <span class="tech-tag">Unreal Engine 5</span>
+            <span class="tech-tag">C++</span>
+            <span class="tech-tag">Blueprints</span>
+          </div>
+          <a href="https://github.com/MariodelaMora" class="card-link" target="_blank" rel="noopener">Ver en GitHub →</a>
+        </div>
+
+        <div class="project-card">
+          <div class="card-header">
+            <span class="project-type">Low Level</span>
+          </div>
+          <h3>2D Arcade Engine (C++)</h3>
+          <p class="project-desc">Desarrollo de un videojuego de plataformas desde cero aplicando Programación Orientada a Objetos.</p>
+          <ul class="project-details">
+            <li>Gestión del ciclo de vida del juego (Game Loop).</li>
+            <li>Lógica de colisiones y recolección de ítems.</li>
+            <li>Gestión de recursos y renderizado de sprites.</li>
+          </ul>
+          <div class="project-tech">
+            <span class="tech-tag">C++</span>
+            <span class="tech-tag">POO</span>
+            <span class="tech-tag">STL</span>
+          </div>
+          <a href="https://github.com/uo281860" class="card-link" target="_blank" rel="noopener">Ver en GitHub →</a>
+        </div>
+
+        <div class="project-card">
+          <div class="card-header">
+            <span class="project-type">Team Project</span>
+          </div>
+          <h3>Enterprise Gym Manager</h3>
+          <p class="project-desc">Sistema integral de gestión de centros deportivos desarrollado bajo metodologías ágiles (SCRUM).</p>
+          <ul class="project-details">
+            <li>Desarrollo colaborativo: Gestión de ramas y control de versiones con Git.</li>
+            <li>Integración de APIs: Implementación de servicios meteorológicos externos para sugerencias de actividades.</li>
+            <li>Capa de Persistencia: Diseño y gestión de base de datos relacional para usuarios, reservas y horarios.</li>
+            <li>Lógica de Negocio: Sistema de validación de conflictos en reservas y gestión de sesiones seguras.</li>
+          </ul>
+          <div class="project-tech">
+            <span class="tech-tag">Java</span>
+            <span class="tech-tag">SQL</span>
+            <span class="tech-tag">Scrum</span>
+            <span class="tech-tag">REST APIs</span>
+          </div>
+          <a href="https://github.com/uo281860" class="card-link" target="_blank" rel="noopener">Ver en GitHub →</a>
+        </div>
+
+        <div class="project-card">
+          <div class="card-header">
+            <span class="project-type">Low Level</span>
+          </div>
+          <h3>Custom OS Kernel (C)</h3>
+          <p class="project-desc">Diseño y desarrollo de un núcleo de sistema operativo básico.</p>
+          <ul class="project-details">
+            <li>Gestión de interrupciones de hardware y software.</li>
+            <li>Control de ciclos de reloj y sincronización de procesos.</li>
+            <li>Implementación de controladores básicos de Entrada/Salida (I/O).</li>
+            <li>Manejo de memoria a bajo nivel.</li>
+          </ul>
+          <div class="project-tech">
+            <span class="tech-tag">C</span>
+            <span class="tech-tag">Ensamblador</span>
+            <span class="tech-tag">Arquitectura de Computadores</span>
+          </div>
+          <a href="https://github.com/uo281860" class="card-link" target="_blank" rel="noopener">Ver en GitHub →</a>
+        </div>
+
+        <div class="project-card">
+          <div class="card-header">
+            <span class="project-type">Foundations</span>
+          </div>
+          <h3>Data Structures Engine (C#)</h3>
+          <p class="project-desc">Implementación desde cero de estructuras de datos fundamentales para optimización de memoria.</p>
+          <ul class="project-details">
+            <li>Desarrollo de listas enlazadas, pilas y colas sin librerías externas.</li>
+            <li>Gestión eficiente de punteros y referencias en .NET.</li>
+            <li>Análisis de complejidad algorítmica (Big O).</li>
+          </ul>
+          <div class="project-tech">
+            <span class="tech-tag">C#</span>
+            <span class="tech-tag">.NET</span>
+            <span class="tech-tag">Algoritmia</span>
+          </div>
+          <a href="https://github.com/uo281860" class="card-link" target="_blank" rel="noopener">Ver en GitHub →</a>
+        </div>
+
+        <div class="project-card">
+          <div class="card-header">
+            <span class="project-type">Fullstack</span>
+            <span class="badge-status">In Progress</span>
+          </div>
+          <h3>Modern Booking System (React + Node)</h3>
+          <p class="project-desc">Plataforma de reservas de alto rendimiento con arquitectura SPA.</p>
+          <ul class="project-details">
+            <li>Desarrollo de API RESTful escalable con Node.js y Express.</li>
+            <li>Interfaz dinámica y reactiva construida con React.</li>
+            <li>Gestión de estado global y consumo de servicios asíncronos.</li>
+            <li>Estado: En desarrollo activo.</li>
+          </ul>
+          <div class="project-tech">
+            <span class="tech-tag">React</span>
+            <span class="tech-tag">Node.js</span>
+            <span class="tech-tag">REST API</span>
+            <span class="tech-tag">MongoDB/SQL</span>
+          </div>
+          <a href="https://github.com/MariodelaMora" class="card-link" target="_blank" rel="noopener">Ver en GitHub →</a>
+        </div>
+
+        <div class="project-card">
+          <div class="card-header">
+            <span class="project-type">Backend/Web</span>
+          </div>
+          <h3>Enterprise Facility Manager (Spring Boot)</h3>
+          <p class="project-desc">Aplicación web robusta para la gestión de instalaciones deportivas con control de acceso.</p>
+          <ul class="project-details">
+            <li>Sistema de autenticación y autorización (RBAC) con roles de Socio y Admin.</li>
+            <li>Gestión de reservas, horarios y disponibilidad en tiempo real.</li>
+            <li>Desarrollo colaborativo en equipo siguiendo estándares de industria.</li>
+            <li>Arquitectura basada en Spring Framework y persistencia con JPA.</li>
+          </ul>
+          <div class="project-tech">
+            <span class="tech-tag">Spring Boot</span>
+            <span class="tech-tag">Java</span>
+            <span class="tech-tag">Thymeleaf/React</span>
+            <span class="tech-tag">MySQL</span>
+          </div>
+          <a href="https://github.com/uo281860" class="card-link" target="_blank" rel="noopener">Ver en GitHub →</a>
+        </div>
+
+        <div class="project-card">
+          <div class="card-header">
+            <span class="project-type">Data Science / AI</span>
+          </div>
+          <h3>Sentiment Analysis Engine (Python)</h3>
+          <p class="project-desc">Desarrollo de un modelo de Procesamiento de Lenguaje Natural para clasificar críticas de cine.</p>
+          <ul class="project-details">
+            <li>Entrenamiento de modelos basados en datasets de opiniones reales.</li>
+            <li>Implementación de lógica de comparación léxica y limpieza de datos (Stopwords, Tokenización).</li>
+            <li>Predicción de polaridad (positivo/negativo) con alta precisión.</li>
+            <li>Uso de estructuras de datos optimizadas para el procesamiento de texto.</li>
+          </ul>
+          <div class="project-tech">
+            <span class="tech-tag">Python</span>
+            <span class="tech-tag">NLP</span>
+            <span class="tech-tag">Machine Learning Concepts</span>
+          </div>
+          <a href="https://github.com/MariodelaMora" class="card-link" target="_blank" rel="noopener">Ver en GitHub →</a>
+        </div>
+
+      </div>
+    </section>
+
+    <section id="education" class="reveal">
+      <h2><span class="section-index">04</span>Educación</h2>
+      <div class="edu-card">
+        <div class="edu-header">
+          <h3>Grado en Ingeniería Informática del Software</h3>
+          <span>2022 - 2026 (Actualidad)</span>
+        </div>
+        <p><strong>Universidad de Oviedo (Escuela de Ingeniería Informática)</strong></p>
+        <p>Especialización en desarrollo de software, gestión de proyectos y sistemas distribuidos.</p>
+      </div>
+    </section>
+
+    <section id="contact" class="reveal contact-section">
+      <h2><span class="section-index">05</span>Contacto</h2>
+      <div class="contact-card">
+        <p>¿Tienes un proyecto en mente o quieres charlar sobre tecnología? Escríbeme, siempre estoy abierto a nuevas oportunidades.</p>
+        <div class="social-links">
+          <a href="mailto:mariodelamoram@gmail.com" class="btn-solid">📧 mariodelamoram@gmail.com</a>
+          <a href="https://github.com/MariodelaMora" class="btn-outline" target="_blank" rel="noopener">GitHub Personal</a>
+          <a href="https://github.com/uo281860" class="btn-outline" target="_blank" rel="noopener">GitHub Estudiante (UO)</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Mario de la Mora Martínez · Oviedo, Asturias</p>
+  </footer>
+
+  <button id="backToTop" class="back-to-top" aria-label="Volver arriba">↑</button>
+
+  <script src="/script.js"></script>
+</body>
+</html>
